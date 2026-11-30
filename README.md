@@ -2,7 +2,7 @@
 
 MovieTime is a cinema ticket booking website I built for my MERN capstone (project no. 19). People pick a movie, choose a show, click their seats on a seat map and get a ticket code. While someone is choosing seats, those seats are held for them, so two people cannot pick the same seat at the same time.
 
-Roll No: 2501730427, K.R. Mangalam University
+Name - Aryan Kumar Roll No: 2501730431, K.R. Mangalam University
 
 ## Roles
 
